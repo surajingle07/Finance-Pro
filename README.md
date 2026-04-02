@@ -44,4 +44,9 @@ A clean and interactive finance dashboard built using React, Vite, Tailwind CSS,
 - **State Management**: Zustand  
 
 ---
+![Dashboard Screenshot](public/Dashboard.png)
+![Data Screenshot](public/Data.png)
+![Expenses Screenshot](public/Expenses.png)
+![User Screenshot](public/User.png)
+![Spend Screenshot](public/Spend.png)
 
